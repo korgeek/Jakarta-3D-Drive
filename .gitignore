@@ -1,0 +1,33 @@
+# Build products, recorded output and machine-specific logs
+build/
+output/
+reports/
+backup/
+work-in-progress/
+*.zip
+*.zip.sha256
+*-source.sha256
+*-delivery.sha256
+*.mp4
+*.m4a
+*.f32
+*.log
+*.state
+.DS_Store
+
+# Local tools, downloads and original street imagery
+.venv/
+__pycache__/
+*.py[cod]
+cache/
+reference/
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+/v2/index.html
+/v2/data/catalogs.txt
+/v2/data/north.json
+/v2/data/drive.json

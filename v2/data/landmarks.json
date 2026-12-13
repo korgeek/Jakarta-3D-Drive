@@ -1,0 +1,2346 @@
+[
+ {
+  "silhouette": "angled bar",
+  "podium": "terrace",
+  "material": "cream",
+  "window_rhythm": "ribbons",
+  "crown": "flat",
+  "entry": "NW",
+  "sign": "unresolved",
+  "id": 120691223,
+  "label": "Deutsche Bank podium",
+  "source": "https://www.openstreetmap.org/way/120691223",
+  "center_ll": [
+   106.82431868548112,
+   -6.195558398955743
+  ],
+  "long_axis_degrees_from_grid_north": 141.73657797495042,
+  "footprint": [
+   [
+    144.37803798075765,
+    740.5968629606068
+   ],
+   [
+    174.8608853511978,
+    701.9481809455901
+   ],
+   [
+    168.66803570475895,
+    697.1252171173692
+   ],
+   [
+    167.49672307970468,
+    694.4748580213636
+   ],
+   [
+    163.72950005426537,
+    690.1191324125975
+   ],
+   [
+    161.3223617094336,
+    688.590075917542
+   ],
+   [
+    155.86010378913488,
+    687.0051624495536
+   ],
+   [
+    151.96458518167492,
+    683.9660104475915
+   ],
+   [
+    121.4046021051472,
+    722.7144837025553
+   ]
+  ],
+  "height_m": 19.5,
+  "floors": 5,
+  "height_tag": 19.5,
+  "levels_tag": 5.0,
+  "neighbor": {
+   "overture": "f7fba8e9-12c6-4560-a86d-c2274b7281ca",
+   "iou": 1.0,
+   "sources": [
+    {
+     "property": "",
+     "dataset": "OpenStreetMap",
+     "license": "ODbL-1.0",
+     "record_id": "w120691223@13",
+     "update_time": "2024-12-06T12:12:27.000Z",
+     "confidence": null,
+     "between": null,
+     "provider": "osm",
+     "resource": "planet",
+     "version": "2026-11-01T00:00:00.000Z"
+    }
+   ]
+  },
+  "confidence": "mapped footprint / massing estimate",
+  "review_range": [
+   20,
+   29
+  ],
+  "review_range_note": "Suggested checks. Some objects sit beyond the crop or behind other buildings.",
+  "vertical_evidence": "OSM tag matches input",
+  "model_note": "envelope interpretation from map + photo context, facade details estimated"
+ },
+ {
+  "silhouette": "hotel wing",
+  "podium": "lobby",
+  "material": "cream",
+  "window_rhythm": "long balcony slit",
+  "crown": "flat",
+  "entry": "west",
+  "sign": "Pullman",
+  "id": 120691230,
+  "label": "Pullman Jakarta Indonesia",
+  "source": "https://www.openstreetmap.org/way/120691230",
+  "center_ll": [
+   106.82381047517839,
+   -6.193270138498251
+  ],
+  "long_axis_degrees_from_grid_north": 179.06193818694032,
+  "footprint": [
+   [
+    61.83485834451858,
+    1003.4323182869703
+   ],
+   [
+    88.3678453094326,
+    1003.8610010966659
+   ],
+   [
+    88.04780309309717,
+    1023.4713663682342
+   ],
+   [
+    106.85445177683141,
+    1023.7717429045588
+   ],
+   [
+    107.36680469405837,
+    992.4814217593521
+   ],
+   [
+    125.06651908287313,
+    992.7634723857045
+   ],
+   [
+    126.128053301014,
+    928.0260081719607
+   ],
+   [
+    107.62028241099324,
+    927.7246200069785
+   ],
+   [
+    107.80426183599047,
+    916.8410097751766
+   ],
+   [
+    92.91615761187859,
+    916.6046012490988
+   ],
+   [
+    92.79768635437358,
+    924.0041056405753
+   ],
+   [
+    84.32972261065152,
+    923.8672972749919
+   ],
+   [
+    84.37545258842874,
+    921.0689764153212
+   ],
+   [
+    63.18896224757191,
+    920.7325374577194
+   ]
+  ],
+  "height_m": 44.7,
+  "floors": 11,
+  "height_tag": 44.7,
+  "levels_tag": 11.0,
+  "neighbor": {
+   "overture": "40667e5a-816b-4fb4-b497-0b15b0d3644a",
+   "iou": 1.0,
+   "sources": [
+    {
+     "property": "",
+     "dataset": "OpenStreetMap",
+     "license": "ODbL-1.0",
+     "record_id": "w120691230@9",
+     "update_time": "2024-12-06T14:31:08.000Z",
+     "confidence": null,
+     "between": null,
+     "provider": "osm",
+     "resource": "planet",
+     "version": "2026-11-01T00:00:00.000Z"
+    }
+   ]
+  },
+  "confidence": "mapped footprint / massing estimate",
+  "review_range": [
+   21,
+   29
+  ],
+  "review_range_note": "Suggested checks. Some objects sit beyond the crop or behind other buildings.",
+  "vertical_evidence": "OSM tag matches input",
+  "model_note": "envelope interpretation from map + photo context, facade details estimated"
+ },
+ {
+  "silhouette": "folded facade",
+  "podium": "porte cochere",
+  "material": "warm stone",
+  "window_rhythm": "diagonal chevrons",
+  "crown": "flat",
+  "entry": "east",
+  "sign": "Grand Indonesia",
+  "id": 120691243,
+  "label": "Grand Indonesia East",
+  "source": "https://www.openstreetmap.org/way/120691243",
+  "center_ll": [
+   106.82176833901056,
+   -6.195661365075882
+  ],
+  "long_axis_degrees_from_grid_north": 153.43890067515565,
+  "footprint": [
+   [
+    -25.991241615032777,
+    556.4371356628835
+   ],
+   [
+    -30.246704297256656,
+    571.0508629474789
+   ],
+   [
+    -30.78209290083032,
+    589.1909884940833
+   ],
+   [
+    -44.174269828246906,
+    615.1946451235563
+   ],
+   [
+    -52.92421794240363,
+    623.176786955446
+   ],
+   [
+    -70.29330303950701,
+    628.8880617599934
+   ],
+   [
+    -102.82296979229432,
+    613.0071112755686
+   ],
+   [
+    -172.28004059568048,
+    676.9396586716175
+   ],
+   [
+    -177.81278130051214,
+    683.8379193916917
+   ],
+   [
+    -204.22568118723575,
+    740.931394547224
+   ],
+   [
+    -202.8686268327292,
+    749.3322776053101
+   ],
+   [
+    -206.2797175020678,
+    748.7578062191606
+   ],
+   [
+    -215.42631834186614,
+    786.3154972773045
+   ],
+   [
+    -211.84855408000294,
+    787.0774165932089
+   ],
+   [
+    -204.90527160314377,
+    775.1310000550002
+   ],
+   [
+    -165.95387946011033,
+    778.6692337542772
+   ],
+   [
+    -164.94789639150258,
+    823.4584670532495
+   ],
+   [
+    -162.85551663208753,
+    820.3545085843652
+   ],
+   [
+    -138.2042965152068,
+    817.5602283161134
+   ],
+   [
+    -115.42759300966281,
+    813.6221390478313
+   ],
+   [
+    -116.18984326825012,
+    797.9307217542082
+   ],
+   [
+    -151.94268298929092,
+    791.0967420209199
+   ],
+   [
+    -152.31754440336954,
+    772.1745000071824
+   ],
+   [
+    -151.88972080952954,
+    706.5545064657927
+   ],
+   [
+    -156.42872787441593,
+    706.2935878373682
+   ],
+   [
+    -156.28337419137824,
+    680.9216249249876
+   ],
+   [
+    -84.01969249965623,
+    683.2836824469268
+   ],
+   [
+    -84.01965465617832,
+    647.8366149067879
+   ],
+   [
+    -90.46947145170998,
+    648.754616279155
+   ],
+   [
+    -90.99451049719937,
+    647.351808372885
+   ],
+   [
+    -78.92611545266118,
+    638.7499834988266
+   ],
+   [
+    -74.02025818172842,
+    639.4741519056261
+   ],
+   [
+    -70.84181871917099,
+    636.7646143976599
+   ],
+   [
+    -65.84208069334272,
+    635.8184104934335
+   ],
+   [
+    -60.30646235507447,
+    636.2086171321571
+   ],
+   [
+    -56.93303857243154,
+    638.7076355796307
+   ],
+   [
+    -48.64214095682837,
+    638.8671799898148
+   ],
+   [
+    -48.38932930666488,
+    641.5759944431484
+   ],
+   [
+    -37.56376080214977,
+    641.7268320973963
+   ],
+   [
+    -26.240844835760072,
+    635.2178811430931
+   ],
+   [
+    -23.06409003259614,
+    625.5737693924457
+   ],
+   [
+    -25.960644057486206,
+    591.1209742743522
+   ]
+  ],
+  "height_m": 32,
+  "floors": 5,
+  "height_tag": null,
+  "levels_tag": 5.0,
+  "neighbor": {
+   "overture": "39078b5a-9028-4b4b-a5ad-8d88be85a272",
+   "iou": 0.36,
+   "sources": [
+    {
+     "property": "",
+     "dataset": "OpenStreetMap",
+     "license": "ODbL-1.0",
+     "record_id": "w974882100@17",
+     "update_time": "2026-09-24T00:57:04.000Z",
+     "confidence": null,
+     "between": null,
+     "provider": "osm",
+     "resource": "planet",
+     "version": "2026-11-01T00:00:00.000Z"
+    }
+   ]
+  },
+  "confidence": "mapped footprint / massing estimate",
+  "review_range": [
+   8,
+   18
+  ],
+  "review_range_note": "Suggested checks. Some objects sit beyond the crop or behind other buildings.",
+  "vertical_evidence": "approximate or alternate height",
+  "model_note": "envelope interpretation from map + photo context, facade details estimated"
+ },
+ {
+  "silhouette": "bowed west wedge",
+  "podium": "recessed colonnade",
+  "material": "blue curtain wall",
+  "window_rhythm": "narrow mullions",
+  "crown": "wing blades",
+  "entry": "west",
+  "sign": "ICBC",
+  "id": 120691263,
+  "label": "The City Tower",
+  "source": "https://www.openstreetmap.org/way/120691263",
+  "center_ll": [
+   106.82359446858993,
+   -6.1991445730527515
+  ],
+  "long_axis_degrees_from_grid_north": 136.55486620168278,
+  "footprint": [
+   [
+    94.51598078024108,
+    312.9034709185362
+   ],
+   [
+    93.42587992805056,
+    311.3367079962045
+   ],
+   [
+    58.82374735234771,
+    278.56342701241374
+   ],
+   [
+    54.13790568266995,
+    283.87724704667926
+   ],
+   [
+    51.59981694724411,
+    292.5459032896906
+   ],
+   [
+    49.88147081981879,
+    301.41081986762583
+   ],
+   [
+    48.993631806341,
+    310.3834804557264
+   ],
+   [
+    48.93611015181523,
+    319.40858617797494
+   ],
+   [
+    49.79927821212914,
+    329.01670340821147
+   ],
+   [
+    53.769338851212524,
+    347.3072500638664
+   ],
+   [
+    56.253023546538316,
+    351.7890460677445
+   ],
+   [
+    57.99186165968422,
+    352.10380656272173
+   ],
+   [
+    59.86051668098662,
+    351.5443857293576
+   ],
+   [
+    93.97077475639526,
+    318.51273459382355
+   ],
+   [
+    94.83901555289049,
+    316.71803902834654
+   ],
+   [
+    95.02037057490088,
+    314.7376863826066
+   ]
+  ],
+  "height_m": 150,
+  "floors": 33,
+  "height_tag": 150.0,
+  "levels_tag": 33.0,
+  "neighbor": {
+   "overture": "3f18bb27-2d00-45ea-a9a6-7323a6bf7e90",
+   "iou": 1.0,
+   "sources": [
+    {
+     "property": "",
+     "dataset": "OpenStreetMap",
+     "license": "ODbL-1.0",
+     "record_id": "w120691263@5",
+     "update_time": "2025-11-12T08:27:47.000Z",
+     "confidence": null,
+     "between": null,
+     "provider": "osm",
+     "resource": "planet",
+     "version": "2026-11-01T00:00:00.000Z"
+    }
+   ]
+  },
+  "confidence": "mapped footprint / massing estimate",
+  "review_range": [
+   1,
+   9
+  ],
+  "review_range_note": "Suggested checks. Some objects sit beyond the crop or behind other buildings.",
+  "vertical_evidence": "OSM tag matches input",
+  "model_note": "envelope interpretation from map + photo context, facade details estimated"
+ },
+ {
+  "silhouette": "L wings",
+  "podium": "private garden",
+  "material": "ivory concrete",
+  "window_rhythm": "recessed blue balcony grid",
+  "crown": "cornice",
+  "entry": "east",
+  "sign": "Hotel Indonesia",
+  "id": 120691276,
+  "label": "Hotel Indonesia Kempinski",
+  "source": "https://www.openstreetmap.org/way/120691276",
+  "center_ll": [
+   106.82195872736295,
+   -6.195397232280643
+  ],
+  "long_axis_degrees_from_grid_north": 88.9433248076678,
+  "footprint": [
+   [
+    -116.18984326825012,
+    797.9307217542082
+   ],
+   [
+    -112.84598942811135,
+    791.8141649998724
+   ],
+   [
+    -94.78398248308804,
+    791.2544655166566
+   ],
+   [
+    -93.99202245438937,
+    764.0111479703337
+   ],
+   [
+    -85.11550633516163,
+    763.8700742218643
+   ],
+   [
+    -84.21290968742687,
+    730.1673775259405
+   ],
+   [
+    -93.34494417707901,
+    730.032832019031
+   ],
+   [
+    -92.84145842364524,
+    696.1434878595173
+   ],
+   [
+    -79.76879999006633,
+    696.3419205658138
+   ],
+   [
+    -79.84230651019607,
+    707.1698420029134
+   ],
+   [
+    -54.26211809820961,
+    707.380622126162
+   ],
+   [
+    -54.00887878704816,
+    700.5447163973004
+   ],
+   [
+    -28.873288691742346,
+    700.215074846521
+   ],
+   [
+    -27.879904987639748,
+    683.2899694442749
+   ],
+   [
+    -84.01969249965623,
+    683.2836824469268
+   ],
+   [
+    -156.28337419137824,
+    680.9216249249876
+   ],
+   [
+    -156.42872787441593,
+    706.2935878373682
+   ],
+   [
+    -151.88972080952954,
+    706.5545064657927
+   ],
+   [
+    -152.31754440336954,
+    772.1745000071824
+   ],
+   [
+    -151.94268298929092,
+    791.0967420209199
+   ]
+  ],
+  "height_m": 55,
+  "floors": 14,
+  "height_tag": null,
+  "levels_tag": 14.0,
+  "neighbor": {
+   "overture": "3d7d61e8-ec78-4396-93ee-101ce9edd447",
+   "iou": 1.0,
+   "sources": [
+    {
+     "property": "",
+     "dataset": "OpenStreetMap",
+     "license": "ODbL-1.0",
+     "record_id": "w120691276@9",
+     "update_time": "2026-05-05T09:47:29.000Z",
+     "confidence": null,
+     "between": null,
+     "provider": "osm",
+     "resource": "planet",
+     "version": "2026-11-01T00:00:00.000Z"
+    }
+   ]
+  },
+  "confidence": "mapped footprint / massing estimate",
+  "review_range": [
+   16,
+   25
+  ],
+  "review_range_note": "Suggested checks. Some objects sit beyond the crop or behind other buildings.",
+  "vertical_evidence": "approximate or alternate height",
+  "model_note": "envelope interpretation from map + photo context, facade details estimated"
+ },
+ {
+  "silhouette": "rectilinear office",
+  "podium": "pilotis",
+  "material": "silver",
+  "window_rhythm": "white banding dark glazing",
+  "crown": "aerials",
+  "entry": "west",
+  "sign": "Wisma Nusantara",
+  "id": 120691360,
+  "label": "Wisma Nusantara",
+  "source": "https://www.openstreetmap.org/way/120691360",
+  "center_ll": [
+   106.82376318813174,
+   -6.193922383693028
+  ],
+  "long_axis_degrees_from_grid_north": 89.38960219483958,
+  "footprint": [
+   [
+    58.136126136174425,
+    906.2281996998936
+   ],
+   [
+    106.02070995105896,
+    906.738355088979
+   ],
+   [
+    106.07960781978909,
+    901.3298434857279
+   ],
+   [
+    121.84189163940027,
+    901.4968841932714
+   ],
+   [
+    122.01899799576495,
+    885.3930058609694
+   ],
+   [
+    107.2639883615775,
+    885.2335655391216
+   ],
+   [
+    107.32318950642366,
+    879.9135323092341
+   ],
+   [
+    58.4313576008426,
+    879.3957845252007
+   ]
+  ],
+  "height_m": 117.5,
+  "floors": 30,
+  "height_tag": 117.5,
+  "levels_tag": 30.0,
+  "neighbor": {
+   "overture": "b1db0d0d-8496-4377-a3d4-6f0be2c5340c",
+   "iou": 1.0,
+   "sources": [
+    {
+     "property": "",
+     "dataset": "OpenStreetMap",
+     "license": "ODbL-1.0",
+     "record_id": "w120691360@6",
+     "update_time": "2024-12-06T14:31:08.000Z",
+     "confidence": null,
+     "between": null,
+     "provider": "osm",
+     "resource": "planet",
+     "version": "2026-11-01T00:00:00.000Z"
+    }
+   ]
+  },
+  "confidence": "mapped footprint / massing estimate",
+  "review_range": [
+   5,
+   29
+  ],
+  "review_range_note": "Suggested checks. Some objects sit beyond the crop or behind other buildings.",
+  "vertical_evidence": "OSM tag matches input",
+  "model_note": "envelope interpretation from map + photo context, facade details estimated"
+ },
+ {
+  "silhouette": "slab",
+  "podium": "retail levels",
+  "material": "glass and grey",
+  "window_rhythm": "wide ribbons",
+  "crown": "flat",
+  "entry": "east",
+  "sign": "life centre",
+  "id": 120827489,
+  "label": "Thamrin Plaza",
+  "source": "https://www.openstreetmap.org/way/120827489",
+  "center_ll": [
+   106.8227263750856,
+   -6.198326167912813
+  ],
+  "long_axis_degrees_from_grid_north": 179.9432153737774,
+  "footprint": [
+   [
+    -41.401165376533754,
+    433.2713856436312
+   ],
+   [
+    -16.43049833411351,
+    433.29618924483657
+   ],
+   [
+    -16.37157824332826,
+    379.57789594493806
+   ],
+   [
+    -41.35329084272962,
+    379.5531370937824
+   ]
+  ],
+  "height_m": 62,
+  "floors": 15,
+  "height_tag": null,
+  "levels_tag": 15.0,
+  "neighbor": {
+   "overture": "538e16eb-4562-488f-8e62-f195e6580757",
+   "iou": 1.0,
+   "sources": [
+    {
+     "property": "",
+     "dataset": "OpenStreetMap",
+     "license": "ODbL-1.0",
+     "record_id": "w120827489@5",
+     "update_time": "2026-07-31T11:50:04.000Z",
+     "confidence": null,
+     "between": null,
+     "provider": "osm",
+     "resource": "planet",
+     "version": "2026-11-01T00:00:00.000Z"
+    }
+   ]
+  },
+  "confidence": "mapped footprint / massing estimate",
+  "review_range": [
+   6,
+   13
+  ],
+  "review_range_note": "Suggested checks. Some objects sit beyond the crop or behind other buildings.",
+  "vertical_evidence": "approximate or alternate height",
+  "model_note": "envelope interpretation from map + photo context, facade details estimated"
+ },
+ {
+  "silhouette": "east fin stepped bar",
+  "podium": "setback lobby",
+  "material": "steel blue",
+  "window_rhythm": "horizontal silver ribbons",
+  "crown": "offset parapet",
+  "entry": "east",
+  "sign": "UOB",
+  "id": 120827509,
+  "label": "UOB Plaza",
+  "source": "https://www.openstreetmap.org/way/120827509",
+  "center_ll": [
+   106.8223527271088,
+   -6.19897997343495
+  ],
+  "long_axis_degrees_from_grid_north": 86.96220951142062,
+  "footprint": [
+   [
+    -110.68579491914716,
+    344.28895091824234
+   ],
+   [
+    -31.609070709673688,
+    348.4854880068451
+   ],
+   [
+    -30.30890718079172,
+    324.2155301012099
+   ],
+   [
+    -109.38556185353082,
+    320.0300640761852
+   ]
+  ],
+  "height_m": 194,
+  "floors": 42,
+  "height_tag": 194.0,
+  "levels_tag": 42.0,
+  "neighbor": {
+   "overture": "60a90114-0501-4f77-9dc4-e458e3b2ebb3",
+   "iou": 1.0,
+   "sources": [
+    {
+     "property": "",
+     "dataset": "OpenStreetMap",
+     "license": "ODbL-1.0",
+     "record_id": "w120827509@7",
+     "update_time": "2024-12-05T15:59:46.000Z",
+     "confidence": null,
+     "between": null,
+     "provider": "osm",
+     "resource": "planet",
+     "version": "2026-11-01T00:00:00.000Z"
+    }
+   ]
+  },
+  "confidence": "mapped footprint / massing estimate",
+  "review_range": [
+   1,
+   11
+  ],
+  "review_range_note": "Suggested checks. Some objects sit beyond the crop or behind other buildings.",
+  "vertical_evidence": "OSM tag matches input",
+  "model_note": "envelope interpretation from map + photo context, facade details estimated"
+ },
+ {
+  "silhouette": "long bar",
+  "podium": "glazed lobby",
+  "material": "blue screen",
+  "window_rhythm": "close vertical",
+  "crown": "flat",
+  "entry": "south",
+  "sign": "unresolved",
+  "id": 303431059,
+  "label": "Transport Hub",
+  "source": "https://www.openstreetmap.org/way/303431059",
+  "center_ll": [
+   106.82378008213975,
+   -6.20184236703728
+  ],
+  "long_axis_degrees_from_grid_north": 11.713303768442971,
+  "footprint": [
+   [
+    87.95166762603913,
+    -28.42791809886694
+   ],
+   [
+    66.84794394881465,
+    -24.108304804190993
+   ],
+   [
+    84.84497163211927,
+    62.69455040432513
+   ],
+   [
+    105.95979735406581,
+    58.374901451170444
+   ]
+  ],
+  "height_m": 49,
+  "floors": 12,
+  "height_tag": null,
+  "levels_tag": 12.0,
+  "neighbor": {
+   "overture": "d7320cf8-11ae-4336-9bf6-4b1e6c20a8b7",
+   "iou": 1.0,
+   "sources": [
+    {
+     "property": "",
+     "dataset": "OpenStreetMap",
+     "license": "ODbL-1.0",
+     "record_id": "w303431059@8",
+     "update_time": "2026-01-22T04:26:12.000Z",
+     "confidence": null,
+     "between": null,
+     "provider": "osm",
+     "resource": "planet",
+     "version": "2026-11-01T00:00:00.000Z"
+    }
+   ]
+  },
+  "confidence": "mapped footprint / massing estimate",
+  "review_range": null,
+  "review_range_note": "Suggested checks. Some objects sit beyond the crop or behind other buildings.",
+  "vertical_evidence": "approximate or alternate height",
+  "model_note": "behind or lateral to departing driver. Approximate station massing only"
+ },
+ {
+  "silhouette": "corner plot",
+  "podium": "canopy",
+  "material": "sandstone",
+  "window_rhythm": "shopfront",
+  "crown": "terrace",
+  "entry": "west",
+  "sign": "Mandarin Oriental",
+  "id": 374263985,
+  "label": "Mandarin podium",
+  "source": "https://www.openstreetmap.org/way/374263985",
+  "center_ll": [
+   106.82367341434475,
+   -6.196070912620283
+  ],
+  "long_axis_degrees_from_grid_north": 118.1179505574103,
+  "footprint": [
+   [
+    87.5324313796591,
+    667.2878880035132
+   ],
+   [
+    104.5331207261188,
+    657.4414148498327
+   ],
+   [
+    119.76937315787654,
+    639.8369228858501
+   ],
+   [
+    89.69791991682723,
+    621.0499083474278
+   ],
+   [
+    58.73190291575156,
+    638.2660485077649
+   ],
+   [
+    49.11760552646592,
+    642.7341194078326
+   ],
+   [
+    48.23476187547203,
+    653.1666715648025
+   ],
+   [
+    47.56997432641219,
+    688.4059079512954
+   ],
+   [
+    55.9801463293843,
+    694.283016435802
+   ],
+   [
+    87.43754254176747,
+    678.3260312080383
+   ]
+  ],
+  "height_m": 8,
+  "floors": 2,
+  "height_tag": 8.0,
+  "levels_tag": 2.0,
+  "neighbor": {
+   "overture": "984327eb-a79a-4abe-8173-9a15860105f3",
+   "iou": 1.0,
+   "sources": [
+    {
+     "property": "",
+     "dataset": "OpenStreetMap",
+     "license": "ODbL-1.0",
+     "record_id": "w374263985@5",
+     "update_time": "2024-12-06T11:55:32.000Z",
+     "confidence": null,
+     "between": null,
+     "provider": "osm",
+     "resource": "planet",
+     "version": "2026-11-01T00:00:00.000Z"
+    }
+   ]
+  },
+  "confidence": "mapped footprint / massing estimate",
+  "review_range": [
+   14,
+   21
+  ],
+  "review_range_note": "Suggested checks. Some objects sit beyond the crop or behind other buildings.",
+  "vertical_evidence": "OSM tag matches input",
+  "model_note": "envelope interpretation from map + photo context, facade details estimated"
+ },
+ {
+  "silhouette": "triangular with clipped tips",
+  "podium": "separate podium",
+  "material": "ivory",
+  "window_rhythm": "deep punched windows",
+  "crown": "thick coping",
+  "entry": "podium",
+  "sign": "fan",
+  "id": 374263986,
+  "label": "Mandarin Oriental",
+  "source": "https://www.openstreetmap.org/way/374263986",
+  "center_ll": [
+   106.82371874534785,
+   -6.196174514656092
+  ],
+  "long_axis_degrees_from_grid_north": 57.412661038958476,
+  "footprint": [
+   [
+    87.5324313796591,
+    667.2878880035132
+   ],
+   [
+    97.2541477548657,
+    661.8682873751968
+   ],
+   [
+    98.77215828665067,
+    626.9136669710279
+   ],
+   [
+    89.69791991682723,
+    621.0499083474278
+   ],
+   [
+    58.73190291575156,
+    638.2660485077649
+   ],
+   [
+    57.914293714100495,
+    648.3555191922933
+   ]
+  ],
+  "height_m": 114,
+  "floors": 25,
+  "height_tag": 114.0,
+  "levels_tag": 25.0,
+  "neighbor": {
+   "overture": "984327eb-a79a-4abe-8173-9a15860105f3",
+   "iou": 0.4152,
+   "sources": [
+    {
+     "property": "",
+     "dataset": "OpenStreetMap",
+     "license": "ODbL-1.0",
+     "record_id": "w374263985@5",
+     "update_time": "2024-12-06T11:55:32.000Z",
+     "confidence": null,
+     "between": null,
+     "provider": "osm",
+     "resource": "planet",
+     "version": "2026-11-01T00:00:00.000Z"
+    }
+   ]
+  },
+  "confidence": "mapped footprint / massing estimate",
+  "review_range": [
+   4,
+   21
+  ],
+  "review_range_note": "Suggested checks. Some objects sit beyond the crop or behind other buildings.",
+  "vertical_evidence": "OSM tag matches input",
+  "model_note": "envelope interpretation from map + photo context, facade details estimated"
+ },
+ {
+  "silhouette": "slab",
+  "podium": "mall",
+  "material": "graphite",
+  "window_rhythm": "tall grid",
+  "crown": "mechanical",
+  "entry": "mall",
+  "sign": "unresolved",
+  "id": 483368939,
+  "label": "The Plaza",
+  "source": "https://www.openstreetmap.org/way/483368939",
+  "center_ll": [
+   106.82252397850195,
+   -6.193372126044107
+  ],
+  "long_axis_degrees_from_grid_north": 89.57289830242313,
+  "footprint": [
+   [
+    -58.21390718955081,
+    971.6490566860884
+   ],
+   [
+    -49.411724263918586,
+    972.4151561092585
+   ],
+   [
+    -21.82598831492942,
+    969.9868084788322
+   ],
+   [
+    -21.013834170880727,
+    942.1793566122651
+   ],
+   [
+    -26.094155284576118,
+    942.2299790773541
+   ],
+   [
+    -25.80675523215905,
+    935.6704540830106
+   ],
+   [
+    -48.154859606176615,
+    935.5038608331233
+   ],
+   [
+    -48.29854183970019,
+    938.7891528140754
+   ],
+   [
+    -71.80963270470966,
+    938.3942842744291
+   ],
+   [
+    -71.92284421646036,
+    940.8831564616412
+   ],
+   [
+    -78.30970045714639,
+    940.8055400680751
+   ],
+   [
+    -78.96771959902253,
+    968.3801956251264
+   ]
+  ],
+  "height_m": 208,
+  "floors": 42,
+  "height_tag": 208.0,
+  "levels_tag": 42.0,
+  "neighbor": {
+   "overture": "d72ee43e-efd3-46a7-b4a8-f33510d53d48",
+   "iou": 1.0,
+   "sources": [
+    {
+     "property": "",
+     "dataset": "OpenStreetMap",
+     "license": "ODbL-1.0",
+     "record_id": "w483368939@5",
+     "update_time": "2026-04-30T20:46:56.000Z",
+     "confidence": null,
+     "between": null,
+     "provider": "osm",
+     "resource": "planet",
+     "version": "2026-11-01T00:00:00.000Z"
+    }
+   ]
+  },
+  "confidence": "mapped footprint / massing estimate",
+  "review_range": [
+   9,
+   29
+  ],
+  "review_range_note": "Suggested checks. Some objects sit beyond the crop or behind other buildings.",
+  "vertical_evidence": "OSM tag matches input",
+  "model_note": "envelope interpretation from map + photo context, facade details estimated"
+ },
+ {
+  "silhouette": "swept wedge",
+  "podium": "mall",
+  "material": "green low-e",
+  "window_rhythm": "close vertical",
+  "crown": "blade",
+  "entry": "mall lobby",
+  "sign": "BCA",
+  "id": 492250605,
+  "label": "Menara BCA",
+  "source": "https://www.openstreetmap.org/way/492250605",
+  "center_ll": [
+   106.82244742891739,
+   -6.1966524891429255
+  ],
+  "long_axis_degrees_from_grid_north": 146.34451425516997,
+  "footprint": [
+   [
+    -102.82296979229432,
+    613.0071112755686
+   ],
+   [
+    -70.29330303950701,
+    628.8880617599934
+   ],
+   [
+    -52.92421794240363,
+    623.176786955446
+   ],
+   [
+    -44.174269828246906,
+    615.1946451235563
+   ],
+   [
+    -30.78209290083032,
+    589.1909884940833
+   ],
+   [
+    -30.246704297256656,
+    571.0508629474789
+   ],
+   [
+    -25.991241615032777,
+    556.4371356628835
+   ],
+   [
+    -26.55869552481454,
+    545.9100306294858
+   ],
+   [
+    -24.49856526905205,
+    546.3121708184481
+   ],
+   [
+    -24.35163849592209,
+    537.530080659315
+   ],
+   [
+    -31.584539541159756,
+    542.4765974320471
+   ],
+   [
+    -29.753616644302383,
+    543.8196192756295
+   ],
+   [
+    -41.99546927213669,
+    553.4727516565472
+   ],
+   [
+    -82.85866175708361,
+    583.0214519575238
+   ]
+  ],
+  "height_m": 230,
+  "floors": 56,
+  "height_tag": 230.0,
+  "levels_tag": 56.0,
+  "neighbor": {
+   "overture": "a512e654-369b-4f64-87ee-29ebd7b30eb9",
+   "iou": 1.0,
+   "sources": [
+    {
+     "property": "",
+     "dataset": "OpenStreetMap",
+     "license": "ODbL-1.0",
+     "record_id": "w492250605@6",
+     "update_time": "2026-05-04T20:20:12.000Z",
+     "confidence": null,
+     "between": null,
+     "provider": "osm",
+     "resource": "planet",
+     "version": "2026-11-01T00:00:00.000Z"
+    }
+   ]
+  },
+  "confidence": "mapped footprint / massing estimate",
+  "review_range": [
+   5,
+   17
+  ],
+  "review_range_note": "Suggested checks. Some objects sit beyond the crop or behind other buildings.",
+  "vertical_evidence": "OSM tag matches input",
+  "model_note": "envelope interpretation from map + photo context, facade details estimated"
+ },
+ {
+  "silhouette": "stepped wings",
+  "podium": "Plaza Indonesia",
+  "material": "beige stone",
+  "window_rhythm": "vertical piers punched",
+  "crown": "setback",
+  "entry": "south",
+  "sign": "Grand Hyatt",
+  "id": 538319724,
+  "label": "Grand Hyatt Jakarta",
+  "source": "https://www.openstreetmap.org/way/538319724",
+  "center_ll": [
+   106.82230999497054,
+   -6.193901812105418
+  ],
+  "long_axis_degrees_from_grid_north": 178.35774282806346,
+  "footprint": [
+   [
+    -109.09383979183622,
+    846.6032156404108
+   ],
+   [
+    -109.3026710638078,
+    859.931142391637
+   ],
+   [
+    -113.04422040388454,
+    869.4997597504407
+   ],
+   [
+    -114.18969192926306,
+    925.9756674245
+   ],
+   [
+    -107.41097058693413,
+    933.8049498070031
+   ],
+   [
+    -33.23378417023923,
+    935.6738335303962
+   ],
+   [
+    -30.522456081584096,
+    874.2819162402302
+   ],
+   [
+    -46.79799220361747,
+    856.7967508025467
+   ],
+   [
+    -85.32759322447237,
+    856.8516068384051
+   ],
+   [
+    -85.51259179715998,
+    867.4476515483111
+   ],
+   [
+    -92.88487495551817,
+    867.2738792803138
+   ],
+   [
+    -92.70744712825399,
+    851.2474372126162
+   ],
+   [
+    -99.33711584832054,
+    851.3697335906327
+   ],
+   [
+    -99.43038788123522,
+    846.7691246010363
+   ]
+  ],
+  "height_m": 122,
+  "floors": 26,
+  "height_tag": 122.0,
+  "levels_tag": 26.0,
+  "neighbor": {
+   "overture": "b10404c8-e636-4ace-9029-dda1c85470c2",
+   "iou": 1.0,
+   "sources": [
+    {
+     "property": "",
+     "dataset": "OpenStreetMap",
+     "license": "ODbL-1.0",
+     "record_id": "w538319724@5",
+     "update_time": "2026-04-30T22:49:15.000Z",
+     "confidence": null,
+     "between": null,
+     "provider": "osm",
+     "resource": "planet",
+     "version": "2026-11-01T00:00:00.000Z"
+    }
+   ]
+  },
+  "confidence": "mapped footprint / massing estimate",
+  "review_range": [
+   8,
+   27
+  ],
+  "review_range_note": "Suggested checks. Some objects sit beyond the crop or behind other buildings.",
+  "vertical_evidence": "OSM tag matches input",
+  "model_note": "envelope interpretation from map + photo context, facade details estimated"
+ },
+ {
+  "silhouette": "mall",
+  "podium": "retail",
+  "material": "rose stone",
+  "window_rhythm": "large panels",
+  "crown": "flat",
+  "entry": "south",
+  "sign": "Plaza Indonesia",
+  "id": 538319726,
+  "label": "Plaza Indonesia",
+  "source": "https://www.openstreetmap.org/way/538319726",
+  "center_ll": [
+   106.82191871211651,
+   -6.193390981907214
+  ],
+  "long_axis_degrees_from_grid_north": 89.31985560650166,
+  "footprint": [
+   [
+    -92.88487495551817,
+    867.2738792803138
+   ],
+   [
+    -92.70744712825399,
+    851.2474372126162
+   ],
+   [
+    -99.33711584832054,
+    851.3697335906327
+   ],
+   [
+    -99.43038788123522,
+    846.7691246010363
+   ],
+   [
+    -109.09383979183622,
+    846.6032156404108
+   ],
+   [
+    -109.3026710638078,
+    859.931142391637
+   ],
+   [
+    -113.04422040388454,
+    869.4997597504407
+   ],
+   [
+    -120.195095417439,
+    869.3362840097398
+   ],
+   [
+    -120.58865641953889,
+    864.3164289854467
+   ],
+   [
+    -210.96170802752022,
+    877.8099549431354
+   ],
+   [
+    -205.70099209644832,
+    917.4417199287564
+   ],
+   [
+    -211.8625642398838,
+    918.5024887174368
+   ],
+   [
+    -205.56427108834032,
+    954.0717045590281
+   ],
+   [
+    -189.39080595201813,
+    951.4945618659258
+   ],
+   [
+    -188.93427407881245,
+    961.9667403660715
+   ],
+   [
+    -191.23376564716455,
+    982.1368632391095
+   ],
+   [
+    -198.81533572659828,
+    982.2624092865735
+   ],
+   [
+    -202.53175482933875,
+    960.4428759161383
+   ],
+   [
+    -219.73751154821366,
+    962.1719410549849
+   ],
+   [
+    -210.27792929694988,
+    1025.52389074862
+   ],
+   [
+    -182.64445720077492,
+    1024.101916961372
+   ],
+   [
+    -184.0274706480559,
+    1043.6274205334485
+   ],
+   [
+    -76.27177526068408,
+    1041.156318699941
+   ],
+   [
+    -76.33638737432193,
+    1044.9058554861695
+   ],
+   [
+    -49.55038215825334,
+    1044.8802803400904
+   ],
+   [
+    -49.68433792178985,
+    1038.101004352793
+   ],
+   [
+    -38.17419592640363,
+    1037.7407572921365
+   ],
+   [
+    -27.956608151900582,
+    1002.6346476450562
+   ],
+   [
+    -21.82598831492942,
+    969.9868084788322
+   ],
+   [
+    -21.013834170880727,
+    942.1793566122651
+   ],
+   [
+    -26.094155284576118,
+    942.2299790773541
+   ],
+   [
+    -25.80675523215905,
+    935.6704540830106
+   ],
+   [
+    -33.23378417023923,
+    935.6738335303962
+   ],
+   [
+    -30.522456081584096,
+    874.2819162402302
+   ],
+   [
+    -46.79799220361747,
+    856.7967508025467
+   ],
+   [
+    -85.32759322447237,
+    856.8516068384051
+   ],
+   [
+    -85.51259179715998,
+    867.4476515483111
+   ]
+  ],
+  "height_m": 29,
+  "floors": 6,
+  "height_tag": null,
+  "levels_tag": 6.0,
+  "neighbor": {
+   "overture": "acb67efd-604c-4e60-ba87-e93406e15a6c",
+   "iou": 1.0,
+   "sources": [
+    {
+     "property": "",
+     "dataset": "OpenStreetMap",
+     "license": "ODbL-1.0",
+     "record_id": "w538319726@14",
+     "update_time": "2026-08-15T18:26:41.000Z",
+     "confidence": null,
+     "between": null,
+     "provider": "osm",
+     "resource": "planet",
+     "version": "2026-11-01T00:00:00.000Z"
+    }
+   ]
+  },
+  "confidence": "mapped footprint / massing estimate",
+  "review_range": [
+   16,
+   29
+  ],
+  "review_range_note": "Suggested checks. Some objects sit beyond the crop or behind other buildings.",
+  "vertical_evidence": "approximate or alternate height",
+  "model_note": "envelope interpretation from map + photo context, facade details estimated"
+ },
+ {
+  "silhouette": "linear rail shelter",
+  "podium": "low concourse",
+  "material": "open steel",
+  "window_rhythm": "column bays",
+  "crown": "pitched canopy",
+  "entry": "west concourse",
+  "sign": "off camera",
+  "id": 605550229,
+  "label": "Sudirman KRL",
+  "source": "https://www.openstreetmap.org/way/605550229",
+  "center_ll": [
+   106.82396336278754,
+   -6.202523083866409
+  ],
+  "long_axis_degrees_from_grid_north": 103.88557143118618,
+  "footprint": [
+   [
+    23.9716773488326,
+    -49.02265013195574
+   ],
+   [
+    29.661244714981876,
+    -26.380407944321632
+   ],
+   [
+    76.69537877070252,
+    -37.989222683012486
+   ],
+   [
+    75.78625267813914,
+    -41.64693511649966
+   ],
+   [
+    227.16237262624782,
+    -79.03067646920681
+   ],
+   [
+    225.72582940908615,
+    -84.77690354175866
+   ],
+   [
+    76.51724900270347,
+    -47.942555187270045
+   ],
+   [
+    74.69922510709148,
+    -55.191621124744415
+   ],
+   [
+    198.7927213764051,
+    -85.82335846871138
+   ],
+   [
+    197.28874334855936,
+    -91.86797178536654
+   ]
+  ],
+  "height_m": 6,
+  "floors": 2,
+  "height_tag": 6.0,
+  "levels_tag": 2.0,
+  "neighbor": {
+   "overture": "6b3d52d4-d2a1-4dca-b280-38cae7330629",
+   "iou": 1.0,
+   "sources": [
+    {
+     "property": "",
+     "dataset": "OpenStreetMap",
+     "license": "ODbL-1.0",
+     "record_id": "w605550229@14",
+     "update_time": "2026-06-01T01:23:02.000Z",
+     "confidence": null,
+     "between": null,
+     "provider": "osm",
+     "resource": "planet",
+     "version": "2026-11-01T00:00:00.000Z"
+    }
+   ]
+  },
+  "confidence": "mapped footprint / massing estimate",
+  "review_range": null,
+  "review_range_note": "Suggested checks. Some objects sit beyond the crop or behind other buildings.",
+  "vertical_evidence": "OSM tag matches input",
+  "model_note": "behind or lateral to departing driver. Approximate station massing only"
+ },
+ {
+  "silhouette": "notched offset volumes",
+  "podium": "connected deck",
+  "material": "light glass",
+  "window_rhythm": "fine vertical",
+  "crown": "north projecting sky box",
+  "entry": "east complex",
+  "sign": "unresolved",
+  "id": 851599140,
+  "label": "Luminary Tower",
+  "source": "https://www.openstreetmap.org/way/851599140",
+  "center_ll": [
+   106.82131118750193,
+   -6.198283808545851
+  ],
+  "long_axis_degrees_from_grid_north": 6.995210957608821,
+  "footprint": [
+   [
+    -205.38794252602383,
+    444.2087636552751
+   ],
+   [
+    -173.2362464738544,
+    440.3048307914287
+   ],
+   [
+    -174.3293030577479,
+    431.42746523953974
+   ],
+   [
+    -157.05707255657762,
+    416.86859956756234
+   ],
+   [
+    -161.2133921337081,
+    382.9952635746449
+   ],
+   [
+    -212.14048934250604,
+    389.1756553761661
+   ]
+  ],
+  "height_m": 304,
+  "floors": 62,
+  "height_tag": 300.0,
+  "levels_tag": 62.0,
+  "neighbor": {
+   "overture": "6c750133-6967-4027-872e-680b55e7b68e",
+   "iou": 1.0,
+   "sources": [
+    {
+     "property": "",
+     "dataset": "OpenStreetMap",
+     "license": "ODbL-1.0",
+     "record_id": "w851599140@4",
+     "update_time": "2024-12-05T15:52:44.000Z",
+     "confidence": null,
+     "between": null,
+     "provider": "osm",
+     "resource": "planet",
+     "version": "2026-11-01T00:00:00.000Z"
+    }
+   ]
+  },
+  "confidence": "mapped footprint / massing estimate",
+  "review_range": [
+   1,
+   11
+  ],
+  "review_range_note": "Suggested checks. Some objects sit beyond the crop or behind other buildings.",
+  "vertical_evidence": "approximate or alternate height",
+  "model_note": "envelope interpretation from map + photo context, facade details estimated",
+  "architecture_source": "https://www.thamrinnine.com/building"
+ },
+ {
+  "silhouette": "offset stacked shafts",
+  "podium": "Thamrin Nine deck",
+  "material": "low iron blue",
+  "window_rhythm": "vertical fins",
+  "crown": "south projecting sky box",
+  "entry": "east complex",
+  "sign": "unresolved",
+  "id": 851599141,
+  "label": "Autograph Tower",
+  "source": "https://www.openstreetmap.org/way/851599141",
+  "center_ll": [
+   106.82125325790852,
+   -6.199043376763657
+  ],
+  "long_axis_degrees_from_grid_north": 6.288202805244623,
+  "footprint": [
+   [
+    -214.64352978847455,
+    356.4800608996302
+   ],
+   [
+    -164.03509026905522,
+    350.9864724352956
+   ],
+   [
+    -169.78162765770685,
+    298.83654416911304
+   ],
+   [
+    -220.38998187414836,
+    304.3412005752325
+   ]
+  ],
+  "height_m": 383,
+  "floors": 75,
+  "height_tag": 383.0,
+  "levels_tag": 75.0,
+  "neighbor": {
+   "overture": "a86afb58-0e8a-4b88-b7fb-b80a211be1e2",
+   "iou": 1.0,
+   "sources": [
+    {
+     "property": "",
+     "dataset": "OpenStreetMap",
+     "license": "ODbL-1.0",
+     "record_id": "w851599141@6",
+     "update_time": "2026-06-12T18:57:25.000Z",
+     "confidence": null,
+     "between": null,
+     "provider": "osm",
+     "resource": "planet",
+     "version": "2026-11-01T00:00:00.000Z"
+    }
+   ]
+  },
+  "confidence": "mapped footprint / massing estimate",
+  "review_range": [
+   1,
+   10
+  ],
+  "review_range_note": "Suggested checks. Some objects sit beyond the crop or behind other buildings.",
+  "vertical_evidence": "OSM tag matches input",
+  "model_note": "envelope interpretation from map + photo context, facade details estimated",
+  "architecture_source": "https://www.thamrinnine.com/building"
+ },
+ {
+  "silhouette": "angled slab",
+  "podium": "separate podium",
+  "material": "light grey",
+  "window_rhythm": "narrow horizontal",
+  "crown": "setback",
+  "entry": "NW",
+  "sign": "Deutsche Bank",
+  "id": 860284928,
+  "label": "Deutsche Bank",
+  "source": "https://www.openstreetmap.org/way/860284928",
+  "center_ll": [
+   106.82428398026256,
+   -6.195547387843202
+  ],
+  "long_axis_degrees_from_grid_north": 141.74900604688037,
+  "footprint": [
+   [
+    159.0641719547566,
+    714.2900817357004
+   ],
+   [
+    166.01817710779142,
+    705.4845826290548
+   ],
+   [
+    156.9620259347139,
+    698.4484130498022
+   ],
+   [
+    158.4057195057394,
+    696.6185598298907
+   ],
+   [
+    150.13752150232904,
+    690.1879777833819
+   ],
+   [
+    145.60804488218855,
+    695.9215372372419
+   ],
+   [
+    143.69913928792812,
+    694.4350071717054
+   ],
+   [
+    121.4046021051472,
+    722.7144837025553
+   ],
+   [
+    131.80368254811037,
+    730.8077969439328
+   ],
+   [
+    133.87554270285182,
+    728.1794701069593
+   ],
+   [
+    136.18401558045298,
+    729.9853655900806
+   ],
+   [
+    137.02160675101914,
+    728.9317923858762
+   ],
+   [
+    143.63615915132686,
+    734.0740484651178
+   ],
+   [
+    151.1631817704765,
+    724.5255669075996
+   ],
+   [
+    152.83900451776572,
+    725.8248792923987
+   ],
+   [
+    160.8399149599718,
+    715.6775298994035
+   ]
+  ],
+  "height_m": 117.5,
+  "floors": 22,
+  "height_tag": 117.5,
+  "levels_tag": 22.0,
+  "neighbor": {
+   "overture": "f7fba8e9-12c6-4560-a86d-c2274b7281ca",
+   "iou": 0.6798,
+   "sources": [
+    {
+     "property": "",
+     "dataset": "OpenStreetMap",
+     "license": "ODbL-1.0",
+     "record_id": "w120691223@13",
+     "update_time": "2024-12-06T12:12:27.000Z",
+     "confidence": null,
+     "between": null,
+     "provider": "osm",
+     "resource": "planet",
+     "version": "2026-11-01T00:00:00.000Z"
+    }
+   ]
+  },
+  "confidence": "mapped footprint / massing estimate",
+  "review_range": [
+   20,
+   29
+  ],
+  "review_range_note": "Suggested checks. Some objects sit beyond the crop or behind other buildings.",
+  "vertical_evidence": "OSM tag matches input",
+  "model_note": "envelope interpretation from map + photo context, facade details estimated"
+ },
+ {
+  "silhouette": "pinisi taper",
+  "podium": "raised platform",
+  "material": "silver and glass",
+  "window_rhythm": "structural ribs",
+  "crown": "open sky deck",
+  "entry": "south",
+  "sign": "Tosari",
+  "id": 1225962464,
+  "label": "Halte Tosari",
+  "source": "https://www.openstreetmap.org/way/1225962464",
+  "center_ll": [
+   106.82310462253909,
+   -6.196705712711512
+  ],
+  "long_axis_degrees_from_grid_north": 178.8859723959315,
+  "footprint": [
+   [
+    11.849830735474825,
+    658.8658873196691
+   ],
+   [
+    12.757176397251897,
+    658.7853506747633
+   ],
+   [
+    13.809525330900215,
+    655.8066134359688
+   ],
+   [
+    14.543712867074646,
+    650.4289637282491
+   ],
+   [
+    17.05525726021733,
+    521.273493072018
+   ],
+   [
+    15.574094717740081,
+    512.1983771510422
+   ],
+   [
+    14.057874980266206,
+    512.2478269282728
+   ],
+   [
+    13.075209536473267,
+    516.1774799227715
+   ],
+   [
+    12.660110946395434,
+    521.0010372325778
+   ],
+   [
+    10.104701355448924,
+    650.2783148046583
+   ],
+   [
+    10.629123301594518,
+    654.7226061616093
+   ]
+  ],
+  "height_m": 10,
+  "floors": 2,
+  "height_tag": null,
+  "levels_tag": 2.0,
+  "neighbor": {
+   "overture": "f3e03683-3bbd-4c71-b4d5-3159b80b33f1",
+   "iou": 1.0,
+   "sources": [
+    {
+     "property": "",
+     "dataset": "OpenStreetMap",
+     "license": "ODbL-1.0",
+     "record_id": "w1225962464@5",
+     "update_time": "2024-05-26T16:52:19.000Z",
+     "confidence": null,
+     "between": null,
+     "provider": "osm",
+     "resource": "planet",
+     "version": "2026-11-01T00:00:00.000Z"
+    }
+   ]
+  },
+  "confidence": "mapped footprint / massing estimate",
+  "review_range": [
+   11,
+   20
+  ],
+  "review_range_note": "Suggested checks. Some objects sit beyond the crop or behind other buildings.",
+  "vertical_evidence": "approximate or alternate height",
+  "model_note": "envelope interpretation from map + photo context, facade details estimated",
+  "architecture_source": "https://www.antaranews.com/berita/3325854/pt-transjakarta-kembali-operasikan-halte-tosari-usai-direvitalisasi"
+ },
+ {
+  "silhouette": "taper",
+  "podium": "raised platform",
+  "material": "white and glass",
+  "window_rhythm": "ribs",
+  "crown": "deck",
+  "entry": "south",
+  "sign": "Bundaran HI",
+  "id": 1226072557,
+  "label": "Halte Bundaran HI",
+  "source": "https://www.openstreetmap.org/way/1226072557",
+  "center_ll": [
+   106.82302005940221,
+   -6.193583625256724
+  ],
+  "long_axis_degrees_from_grid_north": 179.59516302065825,
+  "footprint": [
+   [
+    4.550279798568226,
+    863.5439455322921
+   ],
+   [
+    4.300459182704799,
+    871.3752350285649
+   ],
+   [
+    3.349997826269828,
+    875.0172165669501
+   ],
+   [
+    2.656791823799722,
+    882.6620097700506
+   ],
+   [
+    1.2707179087447003,
+    997.977611431852
+   ],
+   [
+    2.4612404530635104,
+    1012.6721719242632
+   ],
+   [
+    4.730283094453625,
+    1012.6643811967224
+   ],
+   [
+    7.049461190705188,
+    998.2453279215842
+   ],
+   [
+    10.063235723762773,
+    883.1121517010033
+   ],
+   [
+    8.362209391198121,
+    871.2506866585463
+   ],
+   [
+    8.867098119691946,
+    863.5623001102358
+   ],
+   [
+    10.830107433837838,
+    861.4652313198894
+   ],
+   [
+    11.201611584285274,
+    860.0593440737575
+   ],
+   [
+    11.097019473323599,
+    858.6108521930873
+   ],
+   [
+    9.561213969951496,
+    856.1829417143017
+   ],
+   [
+    6.868118949583732,
+    855.185736970976
+   ],
+   [
+    4.103811879991554,
+    856.013665407896
+   ],
+   [
+    3.0779764174949378,
+    857.045762045309
+   ],
+   [
+    2.418501955573447,
+    858.3973384927958
+   ],
+   [
+    2.572495304280892,
+    861.3387514203787
+   ]
+  ],
+  "height_m": 10,
+  "floors": 2,
+  "height_tag": null,
+  "levels_tag": 2.0,
+  "neighbor": {
+   "overture": "dee10903-6414-4397-9215-3bc08033eac7",
+   "iou": 0.517,
+   "sources": [
+    {
+     "property": "",
+     "dataset": "OpenStreetMap",
+     "license": "ODbL-1.0",
+     "record_id": "w1226072557@6",
+     "update_time": "2026-01-14T18:04:40.000Z",
+     "confidence": null,
+     "between": null,
+     "provider": "osm",
+     "resource": "planet",
+     "version": "2026-11-01T00:00:00.000Z"
+    }
+   ]
+  },
+  "confidence": "mapped footprint / massing estimate",
+  "review_range": [
+   22,
+   29
+  ],
+  "review_range_note": "Suggested checks. Some objects sit beyond the crop or behind other buildings.",
+  "vertical_evidence": "approximate or alternate height",
+  "model_note": "envelope interpretation from map + photo context, facade details estimated"
+ },
+ {
+  "silhouette": "stepped residential tower",
+  "podium": "mall",
+  "material": "stone",
+  "window_rhythm": "balcony rows",
+  "crown": "flat",
+  "entry": "mall",
+  "sign": "unresolved",
+  "id": 1340527906,
+  "label": "Kempinski Private Apartment",
+  "source": "https://www.openstreetmap.org/way/1340527906",
+  "center_ll": [
+   106.82126435276095,
+   -6.194752720362708
+  ],
+  "long_axis_degrees_from_grid_north": 1.2866684802725672,
+  "footprint": [
+   [
+    -164.94789639150258,
+    823.4584670532495
+   ],
+   [
+    -165.95387946011033,
+    778.6692337542772
+   ],
+   [
+    -204.90527160314377,
+    775.1310000550002
+   ],
+   [
+    -211.84855408000294,
+    787.0774165932089
+   ],
+   [
+    -215.13927190296818,
+    815.1366628650576
+   ],
+   [
+    -204.87307947606314,
+    829.6784157436341
+   ]
+  ],
+  "height_m": 215,
+  "floors": 57,
+  "height_tag": 215.0,
+  "levels_tag": 57.0,
+  "neighbor": {
+   "overture": "01591a07-c164-423b-bd22-2e25d0981bda",
+   "iou": 1.0,
+   "sources": [
+    {
+     "property": "",
+     "dataset": "OpenStreetMap",
+     "license": "ODbL-1.0",
+     "record_id": "w1340527906@4",
+     "update_time": "2026-06-12T13:56:04.000Z",
+     "confidence": null,
+     "between": null,
+     "provider": "osm",
+     "resource": "planet",
+     "version": "2026-11-01T00:00:00.000Z"
+    }
+   ]
+  },
+  "confidence": "mapped footprint / massing estimate",
+  "review_range": null,
+  "review_range_note": "Suggested checks. Some objects sit beyond the crop or behind other buildings.",
+  "vertical_evidence": "OSM tag matches input",
+  "model_note": "envelope interpretation from map + photo context, facade details estimated"
+ },
+ {
+  "silhouette": "rotated shaft",
+  "podium": "deck",
+  "material": "blue glass",
+  "window_rhythm": "ribbon",
+  "crown": "offset",
+  "entry": "east",
+  "sign": "unresolved",
+  "id": 851599144,
+  "label": "Indonesia 1 South",
+  "source": "https://www.openstreetmap.org/way/851599144",
+  "center_ll": [
+   106.8218894463945,
+   -6.191553532687856
+  ],
+  "long_axis_degrees_from_grid_north": 56.92758402124706,
+  "footprint": [
+   [
+    -112.91235794336535,
+    1182.1080701425672
+   ],
+   [
+    -92.23290307878051,
+    1150.781774520874
+   ],
+   [
+    -124.99181440321263,
+    1129.4489752016962
+   ],
+   [
+    -145.67123444657773,
+    1160.7863164022565
+   ]
+  ],
+  "height_m": 306,
+  "floors": 60,
+  "height_tag": 306.0,
+  "levels_tag": 60.0,
+  "neighbor": {
+   "overture": "bd9af029-3124-4ffa-b65c-ffa56ed8a77c",
+   "iou": 1.0,
+   "sources": [
+    {
+     "property": "",
+     "dataset": "OpenStreetMap",
+     "license": "ODbL-1.0",
+     "record_id": "w851599144@3",
+     "update_time": "2026-06-12T16:05:53.000Z",
+     "confidence": null,
+     "between": null,
+     "provider": "osm",
+     "resource": "planet",
+     "version": "2026-11-01T00:00:00.000Z"
+    }
+   ]
+  },
+  "confidence": "mapped footprint / massing estimate",
+  "review_range": null,
+  "review_range_note": "Suggested checks. Some objects sit beyond the crop or behind other buildings.",
+  "vertical_evidence": "OSM tag matches input",
+  "model_note": "envelope interpretation from map + photo context, facade details estimated"
+ },
+ {
+  "silhouette": "rotated shaft",
+  "podium": "deck",
+  "material": "blue glass",
+  "window_rhythm": "ribbon",
+  "crown": "offset",
+  "entry": "east",
+  "sign": "unresolved",
+  "id": 851599145,
+  "label": "Indonesia 1 North",
+  "source": "https://www.openstreetmap.org/way/851599145",
+  "center_ll": [
+   106.82188836407306,
+   -6.190862321028064
+  ],
+  "long_axis_degrees_from_grid_north": 33.047086432181885,
+  "footprint": [
+   [
+    -144.82613572536502,
+    1226.4572340734303
+   ],
+   [
+    -124.19608256791253,
+    1258.1616303101182
+   ],
+   [
+    -92.79704871377908,
+    1237.9912176392972
+   ],
+   [
+    -113.41601178620476,
+    1206.297851132229
+   ]
+  ],
+  "height_m": 303,
+  "floors": 65,
+  "height_tag": 303.0,
+  "levels_tag": 65.0,
+  "neighbor": {
+   "overture": "e3600871-a151-4941-be86-7ab281e20771",
+   "iou": 1.0,
+   "sources": [
+    {
+     "property": "",
+     "dataset": "OpenStreetMap",
+     "license": "ODbL-1.0",
+     "record_id": "w851599145@3",
+     "update_time": "2026-06-12T16:08:09.000Z",
+     "confidence": null,
+     "between": null,
+     "provider": "osm",
+     "resource": "planet",
+     "version": "2026-11-01T00:00:00.000Z"
+    }
+   ]
+  },
+  "confidence": "mapped footprint / massing estimate",
+  "review_range": null,
+  "review_range_note": "Suggested checks. Some objects sit beyond the crop or behind other buildings.",
+  "vertical_evidence": "OSM tag matches input",
+  "model_note": "envelope interpretation from map + photo context, facade details estimated"
+ }
+]
