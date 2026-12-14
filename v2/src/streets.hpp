@@ -1,9 +1,14 @@
 #pragma once
 #include "path.hpp"
 void strip(int i,float start,float end,float x0,float x1,float h,int m,V c,float step=2){
+ // The narrow paint strips are buried beneath the winter road surface.
+ if(winter && m==ASPHALT && h<.025f && x1-x0<.15f)h-=.04f;
  for(float s=start;s<end-.002;s+=step){
    float b=min(s+step,end);
    quad(road[i].at(s,x0,h).p,road[i].at(s,x1,h).p,road[i].at(b,x1,h).p,road[i].at(b,x0,h).p,m,c,up,(x1-x0)/3.4,b-s);
+   // In the snow pass, the transverse coordinate is signed distance from
+   // the centerline measured in lanes. Align twin grooves with each axle.
+   if(winter && m==ROAD)for(size_t j=vert.size()-6;j<vert.size();j++)vert[j].n.w+=x0/3.4f;
  }
 }
 void curb(int i,float from,float to,float x,float w,float h,int mode){

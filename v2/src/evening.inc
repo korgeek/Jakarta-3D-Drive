@@ -5,6 +5,9 @@ float3 nightSky(float3 r,bool detail,float t){
    float e=saturate(r.y);
    float glow=.76+.26*sin(6.1*r.x-3.42*r.z);
    float3 c=mix(float3(.015,.031,.067),float3(.0009,.0032,.012),smoothstep(-.08,.445,e));
+#ifdef SNOW
+   c=mix(float3(.080,.088,.171),float3(.012,.021,.068),smoothstep(-.08,.51,e));
+#endif
    if(detail){
        float2 p=r.xz/(e+.147);
        float f=fbm(p*.82+float2(t*.0053,0));
@@ -24,9 +27,16 @@ float3 rooms(Hit h,float3 r,float d,thread float& refl,thread float3& N,float3 d
    float pane=smoothstep(sx-aa,sx+aa,cell.x)*smoothstep(sy-aa,sy+aa,cell.y);
    float3 frame=(hotel||ribbon?h.col*h.col:float3(.091,.113,.158))*diffuse*(.75+.25*row);
    float warm=retail?.69+.31*unit:hotel?.81+.19*group:smoothstep(.295,.79,group*.35+row*.65);
+#ifdef SNOW
+   warm=.65+.35*warm;
+#endif
    float3 lamp=mix(float3(.59,.834,1),float3(1,.546,.204),warm);
    float power=.29*unit+.45*group+.26*row;
    float on=retail?.19+.8*power:smoothstep(hotel?.595:.55,hotel?.693:.633,power);
+#ifdef SNOW
+   lamp=mix(float3(1.,.396,.097),float3(1.,.814,.603),1.-warm*.83);
+   on=retail?.64+.44*power:smoothstep(hotel?.514:.492,hotel?.635:.615,power);
+#endif
    float3 dark=float3(.0015,.0047,.012)*(.42+row*1.34+unit*.52);
    float2 parallax=uv+.37*float2(dot(r.xz,float2(-N.z,N.x)),r.y);
    float blind=smoothstep(.29,.33,abs(parallax.x-.5))*step(.55,unit);
@@ -51,10 +61,39 @@ float3 rooms(Hit h,float3 r,float d,thread float& refl,thread float3& N,float3 d
 float streakNoise(float2 P,float d){
    return .36+.82*noise(P*float2(32.8,9.17))+.24*noise(P*92.33)+.08*noise(P*4.264);
 }
+#ifdef SNOW
+float groove(Hit h){
+    float2 p=h.p.xz;
+    float s=h.uv.x*3.4;
+    float lateral=.122*sin(.156*p.y+3.2)+.053*sin(p.y*.077+p.x*.182);
+    float drift=noise(float2(s*.37,p.y*.082))-.5;
+    float clump=noise(p*4.64)*.54+noise(p*17.23)*.31+noise(p*72.44)*.15;
+    float lane=s-lateral*.68-.178*drift-.077*(noise(p*.5)-.5);
+    float x=lane-3.4*round(lane/3.4);
+    float track=abs(abs(x)-.792)+(clump-.5)*.357;
+    float wet=1.-smoothstep(.108,.409,track);
+    float ridge=1.-smoothstep(.016,.036,abs(track-.158));
+    float old=1.-smoothstep(.106,.58,abs(abs(x-.185+.44*drift)-.765));
+    float between=smoothstep(1.1,1.61,abs(x));
+    float wear=.193*(1.-between)+old*.222+wet*(.517+.152*drift)+.174*clump-.133*ridge;
+    return saturate(wear);
+}
+// Use the local panel coordinates and height for grime so that salt on the
+// lower doors is stable as the vehicle moves.
+float capSalt(Hit h){
+    float height=1.-smoothstep(.21,.624,h.p.y);
+    float top=smoothstep(.69,.94,h.n.y)*smoothstep(.81,1.23,h.p.y);
+    float mottling=noise(float2(h.col.x*31.,h.p.y*42.)+h.uv*24.);
+    return saturate((height*(.045+.19*mottling)+top*.35));
+}
+#endif
 float3 localLights(constant NightRig& rig,Hit h,float3 r,float d,float3 N,float3 base,float3 rayMirror){
    float3 p=h.p;
    bool road=h.m==ROAD||h.m==ASPHALT,paint=h.m==PAINT,glass=h.m==WINDSCREEN||h.m==TINT;
    bool ground=road||h.m==PLAZA||h.m==CURB;
+#ifdef SNOW
+   if(h.m==DECOR)return base;
+#endif
    if(d>129||p.y>26||h.m==GLOW||h.m==INTERIOR||h.m==SPRAY||h.m==POOL||d<1.29)return base;
    float3 pos=p-rig.origin.xyz;
    float fwd=dot(pos,rig.aim.xyz),lat=dot(pos.xz,float2(rig.aim.z,-rig.aim.x));
@@ -109,6 +148,18 @@ float3 localLights(constant NightRig& rig,Hit h,float3 r,float d,float3 N,float3
    float3 albedo=h.col*h.col;
    if(h.m==ASPHALT)albedo*=.92;
    if(road)albedo*=.56+.32*noise(p.xz*5.64);
+#ifdef SNOW
+   if(road){
+      float wet=h.m==ROAD?groove(h):.357;
+      albedo=mix(float3(.71,.768,.84),float3(.064,.071,.093),wet);
+      highlight*=.059+.488*wet*wet;
+      power*=.91;
+   }
+   if(h.m==POWDER||h.m==PLAZA||h.m==STONETILE)albedo=float3(.816,.874,.926);
+   if(h.m==LEAF)albedo=mix(albedo,float3(.71,.76,.89),.59);
+   if(h.m==NEEDLES)albedo*=.71;
+   if(h.m>=SIGN&&h.m<WINDSCREEN)return base;
+#endif
    if(glass)albedo=float3(.015);
    float weight=1.-smoothstep(75.,129.,d);
    return base+(highlight+albedo*power*(paint?.87:1.))*weight;

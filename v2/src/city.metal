@@ -19,7 +19,12 @@ vertex Vary project(uint vid[[vertex_id]],uint iid[[instance_id]],constant Camer
 }
 fragment uint4 recordHit(Vary v[[stage_in]]){return uint4(v.packed,as_type<uint2>(v.uv));}
 enum {STONE=1,GLASS,ROAD,GLOW,STEEL,PAINT,TINT,RUBBER,LEAF,PLAZA,CURB,WALL,SHOPS,BRUSH,CHROME,PLANT,ASPHALT,TYRE,TRIM,RIBBON,GRID,PIERS,POOL,SPRAY,STONETILE,SCREEN,INTERIOR,RIDGE,BLUE,SIGN=30,WINDSCREEN=78};
-#if defined(NIGHT)
+#if defined(SNOW)
+constant int POWDER=79,NEEDLES=80,DECOR=81;
+constant float3 sun=float3(-.361,.843,-.401);
+constant float3 lightTint=float3(.079,.084,.104);
+constant float3 amb=float3(.088,.123,.196);
+#elif defined(NIGHT)
 constant float3 sun=float3(-.361,.843,-.401);
 constant float3 lightTint=float3(.021,.031,.056);
 constant float3 amb=float3(.053,.077,.133);
@@ -71,7 +76,11 @@ float3 sky(float3 r,bool detail,float time){
 float3 air(float3 c,float3 dir,float dist,float h){
 #ifdef NIGHT
     float haze=1.-exp(-max(0.f,dist-8.)*(.00145+.00122*exp(-max(0.f,h)*.033)));
+#ifdef SNOW
+    return mix(c,float3(.069,.087,.155),saturate(haze*1.14));
+#else
     return mix(c,float3(.019,.034,.062),haze);
+#endif
 #endif
     float a=1.-exp(-max(0.f,dist-12.)*(.00041+.00017*exp(-max(h,0.f)*.012)));
 #if defined(AFTERNOON)
@@ -158,7 +167,17 @@ float3 road(Hit h,float d,float3 r,thread float& refl,thread float3& N){
 #else
     film*=.91+.1*noise(float2(h.uv.x*5.,h.uv.y*.22));
 #endif
-#ifdef NIGHT
+#if defined(SNOW)
+    float tile=powr(saturate(h.col.g-h.col.r),.25);
+    float exposed=groove(h);
+    float soil=smoothstep(.463,.786,patch*.67+grit*.33);
+    float3 frost=float3(.84,.932,1.)*(.76+.36*patch+.262*(grit-.5))*(1.-.23*soil);
+    float3 slush=float3(.058,.064,.079)*(.47+grit+.38*patch);
+    float2 scatter=float2(noise(p*7.73),noise(p*15.82+9.17))-.5;
+    N=normalize(float3(scatter.x*.122,1.,scatter.y*.089));
+    refl=mix(.014,.067+.239*powr(1.-abs(r.y),4.f),exposed)*(.91+.18*grit);
+    return mix(frost,slush,exposed*(1.-tile*.78));
+#elif defined(NIGHT)
     float wet=smoothstep(.23,.71,patch+.17*noise(p*.92)-.081);
     float2 ripple=p*float2(12.5,36.2);
     float2 drops=float2(noise(ripple+h.vel*.12),noise(ripple.yx+h.vel*.37))-.5;
@@ -178,6 +197,42 @@ float3 baseColor(Hit h,float3 r,float d,float shadow,thread float &refl,thread f
     float3 sunlit=lightTint*shadow*max(0.f,dot(N,sun))*1.29;
     float3 diffuse=amb*(.32+.42*(1+N.y))+sunlit;
 #ifdef NIGHT
+#ifdef SNOW
+    if(m==DECOR)return col;
+    if(m==POWDER){
+        float2 st=P.xz+float2(.42,.71)*P.y;
+        float grain=noise(st*83.);
+        float large=noise(st*2.91);
+        float3 albedo=float3(.91,.954,1.)*(.893+.14*large+.142*(grain-.5));
+        return albedo*(diffuse*1.17+float3(.018,.021,.028));
+    }
+    if(m==NEEDLES)return (.21+.73*noise(P.xz*14.+P.y*8.))*col*col*(diffuse+float3(.37,.21,.069));
+    if(m==PLAZA||m==STONETILE||m==ASPHALT||m==CURB){
+        float2 p=P.xz+float2(P.y*.22,0);
+        float n=.36*noise(p*32.)+.45*noise(p*1.8)+.19*noise(p*.47);
+        float cover=smoothstep(.143,.47,n+.12);
+        if(m==ASPHALT){
+          cover=smoothstep(.21,.75,n);
+          refl=.039;
+          return mix(col*col*.48,float3(.81,.864,.948),cover)*diffuse;
+        }
+        if(N.y>.38||m==PLAZA)
+          return diffuse*float3(.88,.94,1.)*(.801+.238*n);
+        if(m==CURB)return mix(col*col,float3(.75,.83,.94),smoothstep(.24,.49,n*.49+P.y))*diffuse;
+    }
+    if((m==WALL||m==STONE||m==STEEL||m==BRUSH||m==RIDGE)&&N.y>.77&&P.y>2.4){
+       float weight=smoothstep(.73,.97,N.y)*(.61+.37*noise(P.xz*4.1));
+       return diffuse*mix(col*col,float3(.88,.929,1.),weight);
+    }
+    if(m==LEAF || m==PLANT){
+       float n=noise(P.xz*2.3+P.y*1.47)*.55+noise(P.xz*6.73-P.y*4.1)*.45;
+       float cap=smoothstep(.354,.64,n+.23*abs(N.y)+.071*N.y);
+       if(m==PLANT)cap*=.83;
+       float3 pine=col*col*float3(.28,.283,.213);
+       float3 snow=float3(.159,.208,.302)*(.31+.69*n+.158*N.y);
+       return mix(pine,snow,cap);
+    }
+#endif
     if(m==GLOW){
       if(col.r>2.65&&col.b<.1&&col.g<.12)return float3(7.4,.11,.034);
       return col*(col.g>1.5&&col.r<1.?1.4:1.65);
@@ -198,12 +253,23 @@ float3 baseColor(Hit h,float3 r,float d,float shadow,thread float &refl,thread f
       float a=noise(q)-.5,b=noise(q.yx*.42-h.vel*.54)-.5;
       N=normalize(N+float3(a,0,b)*.258);
       refl=.49+.33*rim;
-      return float3(.008,.137,.231)*(.33+.32*a+exp(-abs(radial-27.)*.41));
+#ifdef SNOW
+      return float3(.026,.177,.177)*
+#else
+      return float3(.008,.137,.231)*
+#endif
+       (.33+.32*a+exp(-abs(radial-27.)*.41));
     }
     if(m==SPRAY){
        float u=radial>15.?radial+h.vel*5.45:P.y-h.vel*8.;
        float n=noise(float2(u*3.41,P.x*1.91+P.z*1.39));
        float3 led=mix(float3(.079,.55,1.71),float3(.71,1.12,1.29),smoothstep(.32,.71,n));
+#ifdef SNOW
+       float polar=atan2(P.x-11.26,P.z-775.9);
+       float lit=smoothstep(-.26,.23,cos(polar*8.));
+       led=mix(float3(1.98,.874,.21),float3(.228,.91,1.23),lit);
+       led=mix(led,float3(1.57,1.04,.59),smoothstep(.4,.84,n)*.7);
+#endif
        return led*(.082+1.17*n*n+.24*noise(P.xy*32.5+h.vel*5.));
     }
     if(m==INTERIOR)return col*col*float3(.047,.074,.103)*(.53+.26*N.y)+float3(.00071,.0014,.0021);
@@ -296,6 +362,13 @@ float3 baseColor(Hit h,float3 r,float d,float shadow,thread float &refl,thread f
 
     if(m==PAINT){
 #ifdef NIGHT
+#ifdef SNOW
+        float f=powr(1.-smoothstep(.17,.738,P.y),1.6);
+        float s=capSalt(h);
+        float3 snowPaint=col*col*(diffuse*.978+float3(.012,.018,.03))*(.47+.53*smoothstep(.071,1.24,P.y));
+        refl=(.111+.57*rim)*(1.-.72*s);
+        return mix(snowPaint,float3(.188,.204,.241),s*(.55+.45*f));
+#endif
         refl=.123+.568*rim;
         return col*col*(diffuse*.911+float3(.009,.014,.027))*(.37+.63*smoothstep(.071,1.24,P.y));
 #endif
@@ -384,7 +457,11 @@ kernel void shade(texture2d<uint,access::read>visibility[[texture(0)]],texture2d
         }
 #ifdef NIGHT
         direct=localLights(rig,h,r,d,N,direct,reflect(r,N));
-        if(quality>=3&&d<88.&&h.m!=GLOW&&h.m<SIGN&&h.m!=GLASS&&h.m!=SPRAY){
+        bool matte=h.m<SIGN;
+#ifdef SNOW
+        matte=matte||h.m==POWDER||h.m==NEEDLES;
+#endif
+        if(quality>=3&&d<88.&&h.m!=GLOW&&matte&&h.m!=GLASS&&h.m!=SPRAY){
           float3 a=normalize(cross(N,abs(N.y)<.95?float3(0,1,0):float3(1,0,0)));
           float3 rayDir=normalize(N*sqrt(1.-phase)+a*disk.x+cross(N,a)*disk.y);
           auto ao=tracer.intersect(ray(h.p+h.n*.009,rayDir,.004,6.8),scene,1u);
@@ -433,7 +510,11 @@ kernel void shade(texture2d<uint,access::read>visibility[[texture(0)]],texture2d
             if(h.m==ROAD)N=normalize(N+float3(disk.x,0.,disk.y)*.0046);
         }
 #endif
-        if(refl>.025||(quality>=4&&h.m==ROAD&&d<51.)){
+        if(refl>.025||(quality>=4&&h.m==ROAD&&d<51.
+#ifdef SNOW
+            &&refl>.02
+#endif
+        )){
             float3 dir=reflect(r,N);
             float3 indirect=sky(dir,false,t);
             bool trace=(h.m==ROAD||h.m==PAINT||h.m==TINT||h.m==CHROME||quality>=2);

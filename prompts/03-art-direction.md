@@ -26,6 +26,6 @@ The referenced movie turned out to be unavailable. The reconstruction used publi
 - Prioritize the cars, motorcycles and the finish of each scene. A 1080p movie is enough. A motorcycle can be omitted if it cannot be modeled convincingly.
 - Use a single uppercase fictional registration, **KORGEEK**, with room around the outer letters.
 - Finish the daylight drive first. Reuse its 3D assets, camera and traffic for a rainy night.
-- A third, imaginative Christmas drive with deep snow was requested later. That scene is unfinished and excluded from this release.
+- After the rainy night, reuse the same Jakarta street, vehicles and camera for Christmas. Add falling snow and deep accumulation on the street, trees and cars. The snowy setting is fictional.
 
-The native V2 films run for 57 seconds each. The standard test renders three still frames covering the V1 short and both completed V2 variants.
+The native V2 films run for 57 seconds each. The standard test renders four still frames covering the V1 short and all three V2 variants.

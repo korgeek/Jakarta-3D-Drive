@@ -7,6 +7,10 @@ void bus(){
  box(v(0,2.12,0),v(2.46,1.85,11.87),TRIM,black);
  box(v(0,3.064,0),v(2.38,.17,11.82),WALL,porcelain);
  box(v(0,3.237,-1.83),v(1.86,.291,4.15),RIDGE,silver);
+ if(winter){
+   box(v(0,3.181,0),v(2.392,.077,11.84),POWDER,one);
+   ball(v(0,3.389,-1.83),v(.939,.102,2.079),POWDER,one,6,18);
+ }
  for(int i=0;i<14;i++)box(v(0,3.394,-3.1+i*.183),v(1.62,.02,.043),TRIM,graphite);
  for(float d:{-1.f,1.f}){
    float x=d*1.222;
@@ -50,6 +54,13 @@ void pedestrian(int i){
  V shirt=rgb(i==0?0x66829b:i==1?0xf4ead4:i==2?0x674944:0x96a89b),skin=rgb(0xa57048);
  ball(v(0,1.556,0),v(.099,.132,.106),WALL,skin,7,10);
  ball(v(0,1.614,-.015),v(.102,.086,.108),TRIM,black,7,10);
+ if(winter){
+    V wool=rgb(i==1?0xc32b31:i==3?0x906332:0x2a4552);
+    ball(v(0,1.662,0),v(.121,.119,.124),WALL,wool,7,10);
+    ball(v(0,1.766,-.014),one*.043,TRIM,porcelain,4,7);
+    tube(v(0,1.342,0),v(0,1.458,0),.149,TRIM,wool,12,.117,true);
+    tube(v(0,.74,0),v(0,1.317,0),.195,WALL,shirt*.66f,12,.188,true);
+ }
  if(i==2)ball(v(0,1.536,-.065),v(.122,.193,.121),WALL,rgb(0x9b7b74),8,12);
  tube(v(0,.822,0),v(0,1.357,0),.149,WALL,shirt,10,.181,true);
  tube(v(0,1.32,0),v(0,1.46,0),.091,WALL,skin,8);

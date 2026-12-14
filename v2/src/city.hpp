@@ -8,6 +8,7 @@
 #include "ground.hpp"
 #include "traffic.hpp"
 #include "refinement.hpp"
+#include "winter.hpp"
 int district,firstMovable;
 void makeCity(){
  load();district=beginMesh();
@@ -15,6 +16,7 @@ void makeCity(){
  else box(v(0,-.06,0),v(130,.12,130),WALL,rgb(0xc3c1b9));
  endMesh();place(district);
  if(studio<0){vegetation();easternPlanting();guardPlants();}
+ if(winter)winterScenes();
  firstMovable=meshes.size();cars();publicFleet();figures();cabinId=beginMesh();interior();endMesh();
 }
 void sceneAt(float t,V eye){

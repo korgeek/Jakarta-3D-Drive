@@ -47,7 +47,7 @@ if '--single' in sys.argv:
  sys.exit(0)
 out=Path('output')
 movies_only='--with-studies' not in sys.argv
-videos=[out/(s+'.mp4') for s in ['Jakarta-1080p','Jakarta-Rain-1080p']]
+videos=[out/(s+'.mp4') for s in ['Jakarta-1080p','Jakarta-Rain-1080p','Jakarta-Christmas-1080p']]
 if not movies_only:
  videos.extend(out/'fleet'/f'{k}.mp4' for k in range(10))
 if '--review' in sys.argv:

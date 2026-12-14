@@ -1,4 +1,4 @@
-// Cabin ambience. All signals are synthesized, no recordings or music.
+// Cabin ambience. All signals are synthesized, no recordings.
 #include <cmath>
 #include <cstdlib>
 #include <vector>
@@ -26,6 +26,7 @@ struct Band{
 };
 struct Pass{double gain,pan,vel;};
 using Frame=array<Pass,3>;
+#include "chimes.inc"
 int main(){
  vector<Frame> layers(steps);vector<double> speed(steps+1);
  ifstream track("data/track.csv");string row;
@@ -54,6 +55,8 @@ int main(){
  const string variant=getenv("VARIANT")?getenv("VARIANT"):"day";
  const bool rainy=variant=="rain";
  vector<float> weather(out.size(),0);
+ const bool snowfall=variant=="snow";
+ if(snowfall)solstice(weather);
  if(rainy){
    // Quiet impulses on the glass and roof. A fixed seed keeps segment seams silent.
    std::mt19937 taps(55402);
@@ -118,6 +121,11 @@ int main(){
        double motor=(.092*wiper[k](rand1())+.0043*sin(2*tau*79*t))*moving+turn;
        double tireWash=.048*spray[k](rand1())*(v/17.)*(.746+.232*sin(.72*t+.48*k));
        cabin=.84*cabin+weather[2*i+k]+motor+tireWash+.052*storm[k](rand1());
+     }
+     if(snowfall){
+       // Low, soft packed snow with irregular crystals rubbing at the tire.
+       double snowCrush=storm[k](rand1())*(.015+.009*sin(3.81*t+k*.58))*(v/16.);
+       cabin=.493*base+.421*tilt[k]+.33*hiss+snowCrush+weather[2*i+k];
      }
      out[2*i+k]=float(cabin*fade);
    }

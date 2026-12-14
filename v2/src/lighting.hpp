@@ -2,6 +2,8 @@
 #include "path.hpp"
 const string rendition=getenv("VARIANT")?getenv("VARIANT"):"day";
 const bool afterDark=rendition!="day"&&getenv("AFTERNOON")&&!getenv("STUDIO")&&!getenv("CHECKS");
+const bool winter=afterDark&&rendition=="snow";
+constexpr int POWDER=79,NEEDLES=80,DECOR=81;
 // Calibrated to the exposure of this film. Positions in the same metric grid as the geometry.
 struct Emitter{F pos,tint;};
 struct NightRig{

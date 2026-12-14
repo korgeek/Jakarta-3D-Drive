@@ -284,6 +284,7 @@ struct Body{
      tube(p,q,.034,TRIM,rubber,8,.028,true);
      ball(q,v(.104,.064,.117),TRIM,rubber,7,12);
      ball(q+up*.017,v(.102,.052,.112),PAINT,one,7,12);
+     if(winter)ball(q+up*.063,v(.084,.022,.084),POWDER,one,5,9);
      ball(q-north*.082,v(.085,.043,.018),CHROME,silver,6,12);
      tube(q+v(-.051,.004,.106),q+v(.052,.004,.106),.006,STEEL,porcelain,5);
    }
@@ -295,6 +296,17 @@ struct Body{
      float a=i/12.f-1,b=(i+1)/12.f-1,t=j/18.f,w=(j+1)/18.f;
      V n=unit(v(a*a*a*.32,1,0)),m=unit(v(b*b*b*.32,1,0));
      patch(roof(a,t),roof(b,t),roof(b,w),roof(a,w),n,m,m,n,PAINT,one);
+     if(winter){
+       auto mantle=[&](float x,float y){
+        float edge=smooth(0,.144,1-abs(x))*smooth(0,.086,min(y,1-y));
+        float depth=(.063f+.011f*sinf(14*x+11*y+k)+.006f*cosf(23*y-21*x))*(k==3?.43f:1.f);
+        return roof(x,y)+up*(edge*depth-.004f);
+       };
+       auto normal=[&](float x,float y){
+        return unit(simd::cross(mantle(x,y+.004)-mantle(x,y-.004),mantle(x+.004,y)-mantle(x-.004,y)));
+       };
+       patch(mantle(a,t),mantle(b,t),mantle(b,w),mantle(a,w),normal(a,t),normal(b,t),normal(b,w),normal(a,w),POWDER,one);
+     }
    }
    for(float dir:{-1.f,1.f}){
      bool front=dir>0;
@@ -328,6 +340,14 @@ struct Body{
        for(int j=0;j<8;j++){
          float t=j/8.f,w=t+.125f;
          quad(hood(a,t),hood(b,t),hood(b,w),hood(a,w),PAINT,one);
+         if(winter){
+            auto flurry=[&](float u,float l){
+              float ridge=sinf(pi*l)*smooth(.92,.74,abs(u));
+              float thaw=front?.36f+.64f*smooth(.1,.62,abs(u)):.85f;
+              return hood(u,l)+up*(ridge*thaw*(.032+.013*sinf(21*u+9*l))-.003);
+            };
+            quad(flurry(a,t),flurry(b,t),flurry(b,w),flurry(a,w),POWDER,one);
+         }
          if(front&&(i==4||i==24))cut(hood(a,t),hood(a,w),.003);
        }
        if(front)cut(hood(a,.016),hood(b,.016),.005);
@@ -338,6 +358,14 @@ struct Body{
          float a=j/14.f-1,b=(j+1)/14.f-1;
          auto lip=[&](float u,float w){return glass(u,.988)+v(u*.018,.012-.012*u*u-.012*w,-w*(tall?.16f:.145f-.026f*u*u));};
          quad(lip(a,0),lip(b,0),lip(b,1),lip(a,1),PAINT,one);
+         if(winter){
+            auto cap=[&](float u,float t){
+              return lip(u,t)+up*(smooth(1,.86,abs(u))*(.036+.008*cosf(u*24))*(1.f-.45f*t)-.002f);
+            };
+            quad(cap(a,0),cap(b,0),cap(b,1),cap(a,1),POWDER,one);
+            quad(lip(a,1),lip(b,1),cap(b,1),cap(a,1),POWDER,one);
+            quad(lip(a,0),lip(b,0),cap(b,0),cap(a,0),POWDER,one);
+         }
          quad(lip(a,1),lip(b,1),lip(b,1)-up*.042,lip(a,1)-up*.042,PAINT,one);
          quad(lip(a,0)-up*.042,lip(b,0)-up*.042,lip(b,1)-up*.042,lip(a,1)-up*.042,TRIM,black);
        }

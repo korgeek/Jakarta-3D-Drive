@@ -4,7 +4,7 @@ The public project includes procedural models, processed scene inputs and render
 
 ## 촬영 자료와 지도
 
-거리 사진과 이를 보정·크롭한 비교표, 사진에서 유도한 공간 정보에는 **© Grab and KartaView Contributors**를 표시한다. [KartaView 이용 조건](https://kartaview.org/terms)과 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)을 따른다. 이 작업에서 사진을 조정한 부분은 해상도 표준화, 방사 왜곡 보정, 상하 크롭, 투영 오차 표시와 비교용 배치다. 주행 결과의 공간 구성을 사진과 대조했으며, 출처 표기와 동일조건변경허락을 유지할 수 있도록 주간과 우천 영상, 스틸과 지점 비교표에도 해당 정보를 붙였다. 소스 코드, 지리 데이터베이스, 상표와 타사 참고 문헌은 별도다.
+거리 사진과 이를 보정·크롭한 비교표, 사진에서 유도한 공간 정보에는 **© Grab and KartaView Contributors**를 표시한다. [KartaView 이용 조건](https://kartaview.org/terms)과 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)을 따른다. 이 작업에서 사진을 조정한 부분은 해상도 표준화, 방사 왜곡 보정, 상하 크롭, 투영 오차 표시와 비교용 배치다. 주행 결과의 공간 구성을 사진과 대조했으며, 출처 표기와 동일조건변경허락을 유지할 수 있도록 주간·우천·크리스마스 영상, 미리보기, 스틸과 지점 비교표에도 해당 정보를 붙였다. 소스 코드, 지리 데이터베이스, 상표와 타사 참고 문헌은 별도다.
 
 - [북행 기록 2352686](https://kartaview.org/details/2352686/204)은 2020년 6월 7일의 간헐 촬영이다. 북행 사진 31장을 사용했다. 이 중 204번부터 251번까지 29장을 비교표에 실었다. 마지막 두 장도 위치 추정에 사용했다.
 - [보조 기록 2421890](https://kartaview.org/details/2421890/81)은 2020년 6월 19일의 39장이다. [2024년 파노라마 2503986681](https://api.kartaview.org/2.0/photo/2503986681)에서 UOB 앞 자전거 차로, 맞은편 곡면, 가로수와 정류장 주변을 교차 확인했다. 파노라마는 SfM 입력에서 제외했다.

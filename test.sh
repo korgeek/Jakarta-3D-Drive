@@ -20,6 +20,12 @@ render() {
   ffmpeg -nostdin -v error -xerror -i "$dest" -frames:v 1 -f null -
   echo "OK  $version/$dest"
 }
+require_distinct_samples() {
+  if cmp -s "build/samples/$1.png" "build/samples/$2.png"; then
+    echo "$1 and $2 images are identical" >&2
+    exit 1
+  fi
+}
 for version in v1 v2; do
   (
     cd "$version"
@@ -28,14 +34,14 @@ for version in v1 v2; do
     if [[ "$version" == v1 ]]; then
       render sudirman 229 3
     else
-      export AFTERNOON=1 VARIANT=day
-      render day 1155 4
-      export VARIANT=rain
-      render rain 1155 4
-      if cmp -s build/samples/day.png build/samples/rain.png; then
-        echo "Day and rain images are identical" >&2
-        exit 1
-      fi
+      export AFTERNOON=1
+      for mode in day rain snow; do
+        export VARIANT="$mode"
+        render "$mode" 1155 4
+      done
+      require_distinct_samples day rain
+      require_distinct_samples day snow
+      require_distinct_samples rain snow
     fi
   )
 done

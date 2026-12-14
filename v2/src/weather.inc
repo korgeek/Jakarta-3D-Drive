@@ -24,10 +24,20 @@ vertex Streak shower(uint vert[[vertex_id]],uint index[[instance_id]],constant G
    float2 key=square+float2(lane*1.313,lane*2.387);
    float a=hash(key),b=hash(key+34.1),e=hash(key-16.87),f=hash(key+.379);
    float t=c.eye.w;
+#ifdef SNOW
+   float fall=1.21+1.14*f;
+   float y=fract(e-t*fall/18.)*18.;
+   float phi=6.28318*b+t*(.717+.44*a);
+   float phase=t*1.58+6.28318*e;
+   float2 xz=(square+float2(a,b))*4.+float2(-.35,.124)*(y-6.);
+   xz+=float2(.52*sin(phi),.29*cos(phase));
+   float3 s=float3(xz.x,y,xz.y),v=float3(.35*fall+.52*(.717+.44*a)*cos(phi),-fall,-.124*fall-.4582*sin(phase));
+#else
    float fall=7.65+3.72*f;
    float y=fract(e-t*fall/18.)*18.;
    float2 xz=(square+float2(a,b))*4.+float2(-.225,.108)*(y-6.);
    float3 s=float3(xz.x,y,xz.y),v=float3(.225,-1,-.108)*fall;
+#endif
    float3 delta=s-c.eye.xyz;
    float z=length(delta);
    float3 q=projectPoint(c,delta);
@@ -36,6 +46,19 @@ vertex Streak shower(uint vert[[vertex_id]],uint index[[instance_id]],constant G
    float2 center=q.xy/q.z;
    float2 size=c.extra.yz;
    float2 stretch=(center-q0.xy/max(.07f,q0.z))*size*.26;
+#ifdef SNOW
+   float len=max(.0001f,length(stretch));
+   float2 axis=len>.001?stretch/len:float2(0,1);
+   float2 side=float2(-axis.y,axis.x);
+   float r=clamp((.764+(3.61+11.47*f*f)/z)*size.y/1080.,.77,11.);
+   float2 coord=float2(vert==0||vert==3||vert==5?-1.:1.,vert==0||vert==1||vert==3?-1.:1.);
+   float elong=min(.38*len,r*3.);
+   float2 pp=center+2.*(side*r*coord.x+axis*(elong+r)*coord.y)/size;
+   float depth=(1.-smoothstep(16.,39.,z))*smoothstep(1.49,3.2,z);
+   float weight=(.069+.891*f*f*f)*depth*smoothstep(.07,.38,y)*(1.-smoothstep(16.,17.97,y));
+   weight*=r/(r+elong*.536);
+   return {float4(pp,0,1),coord,float4(float3(.72,.873,1.19)*weight,weight*.796),z};
+#else
    float len=max(.172f,length(stretch));
    float2 axis=stretch/len;
    float2 side=float2(-axis.y,axis.x);
@@ -44,10 +67,16 @@ vertex Streak shower(uint vert[[vertex_id]],uint index[[instance_id]],constant G
    float2 coord=float2(vert==0||vert==3||vert==5?-1.:1.,vert==0||vert==1||vert==3?-1.:1.);
    float2 pp=center+2.*(side*w*coord.x+axis*(len*.5+.55)*coord.y)/size;
    return {float4(pp,0,1),coord,float4(float3(.71,.85,1.)*strength,strength*.69),z};
+#endif
 }
 fragment float4 scatter(Streak p[[stage_in]],texture2d<float,access::read> zbuf[[texture(0)]]){
    float behind=zbuf.read(uint2(p.position.xy)).r-p.z;
+#ifdef SNOW
+   float rr=dot(p.pt,p.pt);
+   float k=smoothstep(.001,.21,behind)*(1.-smoothstep(.047,.984,rr));
+#else
    float k=smoothstep(.01,.31,behind)*(1.-smoothstep(.12,1.,abs(p.pt.x)))*(1.-smoothstep(.48,1.,abs(p.pt.y)));
+#endif
    return p.rgba*k;
 }
 float3 sampleGlass(texture2d<float> im,float2 uv){
@@ -101,6 +130,40 @@ float3 glazing(texture2d<float> im,float2 uv,float2 size,Camera c,constant Night
     float2 q=(uv*2.-1.)*float2(c.right.w,-c.top.w);
     float3 ray=normalize(c.look.xyz+c.right.xyz*q.x+c.top.xyz*q.y);
     float2 glass=float2(atan2(dot(ray.xz,float2(rig.aim.z,-rig.aim.x)),dot(ray,rig.aim.xyz)),ray.y/max(.62f,length(ray.xz)));
+#ifdef SNOW
+    // The warm, cleared windshield retains a little frost at its perimeter.
+    float sideEdge=abs(glass.x-.021);
+    float frost=noise(glass*119.)*.33+noise(glass*241.)*.15+noise(glass*29.)*.52;
+    float rim=1.-smoothstep(.003,.073,abs(sideEdge-.609)+.024*(frost-.5));
+    float lower=(1.-smoothstep(-.307,-.231,glass.y+.021*frost));
+    float ice=saturate(.26*rim+.64*lower)*smoothstep(.284,.793,frost);
+    float3 snowScene=mix(scene,float3(.34,.392,.499),ice*.53)+halo*1.18;
+    // Rear lamp pairs locate the wheels. Keep the wake below the bumper
+    // and reject occluded wheels and headlights of approaching traffic.
+    if(ray.y<.015){
+       for(int j=0;j<12;j++){
+          float4 lamp=rig.tails[j].pos;
+          if(lamp.w==0.)break;
+          float3 tint=rig.tails[j].tint.rgb;
+          if(tint.b>.1)continue;
+          float3 vec=lamp.xyz-c.eye.xyz;
+          vec.y=.14-c.eye.y;
+          float reach=dot(vec,ray);
+          if(reach<3.2||reach>41.||reach>d+1.1)continue;
+          float side=dot(ray.xz,float2(-vec.z,vec.x));
+          if(abs(side)>.95)continue;
+          float3 point=c.eye.xyz+ray*(reach-.74);
+          float grain=noise(point.xz*3.43+float2(1.1*t,7.36*t));
+          float height=point.y-.132-.09*grain;
+          float a=exp(-side*side*8.4-18.*height*height)*(.045+.178*grain);
+          a*=smoothstep(-.07,.109,point.y)*(1.-smoothstep(27.,41.,reach));
+          snowScene=mix(snowScene,float3(.264,.297,.401)+tint*.024,a);
+       }
+    }
+    float3 illumination=float3(1.)+min(float3(2.7),halo*11.);
+    float soft=smoothstep(.02,.21,length(scene));
+    return snowScene*(1.-saturate(drops.a))+drops.rgb*(.86+.267*soft)*illumination;
+#else
     Wipe a=wiper(glass,t,float2(.523,-.437),.884);
     Wipe b=wiper(glass,t,float2(-.181,-.438),.798);
     float age=min(a.age,b.age),blade=max(a.blade,b.blade);
@@ -144,4 +207,5 @@ float3 glazing(texture2d<float> im,float2 uv,float2 size,Camera c,constant Night
        }
     }
     return mix(wet,float3(.001,.002,.003),blade*.97);
+#endif
 }

@@ -73,7 +73,7 @@ struct Engine{
         q=d->newCommandQueue();
         std::ifstream in("src/city.metal");std::ostringstream s;
         if(getenv("AFTERNOON")&&!survey&&studio<0)s<<"#define AFTERNOON 1\n";
-        if(afterDark)s<<"#define NIGHT 1\n#define RAIN 1\n";
+        if(afterDark)s<<"#define NIGHT 1\n"<<(winter?"#define SNOW 1\n":"#define RAIN 1\n");
         std::string line;
         while(std::getline(in,line)){
             if(line=="// NIGHT_MATERIALS"||line=="// NIGHT_OPTICS"){
